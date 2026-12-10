@@ -6,6 +6,7 @@ description: "Call or text (678) 561-3435, or send a message to book a home visi
 
 <h1>Contact Us</h1>
 <p>Have a question or want to book? Call or text us, or send a message and we’ll get back within one business day.</p>
+<p class="caption">Appointments Monday–Friday, 9 AM–5 PM · Saturday mornings by appointment · Closed Sundays</p>
 
 <form id="contactForm" action="https://forms.gle/iNwjL6GxqjUjewus7" method="POST">
   <div class="row">
