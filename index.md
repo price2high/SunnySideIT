@@ -1,12 +1,12 @@
 ---
 layout: default
 title: Friendly Tech Help for Seniors in Atlanta
-description: "Patient, plain-spoken tech help for seniors in the Atlanta area â€” in-home visits, remote support, and friendly lessons at your pace. Call or text (678) 561-3435."
+description: "Patient, plain-spoken tech help for seniors in the Atlanta area â€” in-home visits and friendly lessons at your pace. $45/hour with a 1-hour minimum. Call or text (678) 561-3435."
 ---
 
 <section class="hero">
   <h1>Friendly tech help for seniors</h1>
-  <p>Patient, plain-spoken help - at your pace, in your home or by phone. Serving the Atlanta area.</p>
+  <p>Patient, plain-spoken help - at your pace, in your home. Serving the Atlanta area.</p>
   <p>
     <a class="btn" href="{{ '/seminars' | relative_url }}">See Upcoming Seminars</a>
     <a class="btn secondary" href="{{ '/services' | relative_url }}">Personal Support</a>
@@ -22,7 +22,7 @@ description: "Patient, plain-spoken tech help for seniors in the Atlanta area â€
     </div>
     <div class="card">
       <h3>One-on-One Help</h3>
-      <p>We come to you or connect remotely to set up devices, apps, and accounts.</p>
+      <p>We come to you to set up devices, apps, and accounts.</p>
     </div>
     <div class="card">
       <h3>Online Safety</h3>
@@ -42,6 +42,7 @@ description: "Patient, plain-spoken tech help for seniors in the Atlanta area â€
     <li>Learning your device, one step at a time</li>
   </ul>
   <p class="notice"><strong>Help you can trust.</strong> Patient, one-on-one help in plain language - no jargon, no rushing. We explain as we go, and we will never ask for your passwords.</p>
+  <p><strong>Pricing:</strong> $45/hour with a 1-hour minimum, confirmed before we book â€” no surprises.</p>
 </section>
 
 <section>
@@ -63,7 +64,7 @@ description: "Patient, plain-spoken tech help for seniors in the Atlanta area â€
     </details>
     <details>
       <summary>Do you offer home visits?</summary>
-      <p>Yes. We serve local neighborhoods and also offer remote help.</p>
+      <p>Yes â€” every visit is in person. We serve the Atlanta area inside I-285 (areas just outside add a $25 travel fee).</p>
     </details>
   </div>
 </section>
