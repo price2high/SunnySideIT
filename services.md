@@ -42,4 +42,4 @@ description: "In-home tech visits for seniors in Atlanta — $45/hour with a 1-h
 
 <p class="notice">All services include simple follow-up notes and an easy print guide when helpful.</p>
 <p class="notice"><strong>Good to know:</strong> Appointments Monday–Friday, 9 AM–5 PM (Saturday mornings by appointment; closed Sundays). Visits inside the I-285 Perimeter have no travel fee; outside the Perimeter adds a flat $25 travel fee, told to you before booking. If we can't resolve your issue, you pay only travel plus the $45 diagnostic minimum — and we'll assist you through the proper channels to get it resolved.</p>
-<p><a class="btn" href="{{ '/contact' | relative_url }}">Book a session</a></p>
+<p><a class="btn" href="https://calendar.app.google/mx1MU3xUgnipYE9J8">Book a session</a></p>
